@@ -5,7 +5,7 @@ module.exports = {
     {
       name: 'aeo-api',
       script: 'dist/index.js',
-      cwd: '/root/ankit/code/aeo-api',
+      cwd: '/opt/aeo-api',
       instances: 1,
       autorestart: true,
       watch: false,
